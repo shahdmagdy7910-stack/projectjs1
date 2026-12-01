@@ -1,0 +1,641 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #FAF0BE !important;
+    
+}
+.login-page{
+    background-image:url(../images/mm.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.container{
+    width: 90%;
+    margin: auto;
+}
+
+header{
+    height: 70px;
+    background-image: url(../images/h1.jpg);
+    
+    padding: 10px 0px;
+}
+.header-content{
+    display: flex;
+
+}
+.header-content .hg{
+    color: rgb(252, 188, 70);
+    font-size: 50px;
+    margin-right: 15px;
+    margin-left: -80px;
+}
+.header-content .brand{
+    font-size: 30px;
+    text-decoration: none;
+   color: rgb(250, 200, 107);
+    margin-right: 7px;
+    /* margin-left: -20px; */
+}
+.header-content .brand2{
+    font-size: 30px;
+    text-decoration: none;
+    color: white;
+    margin-right: 870px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+}
+nav li a{
+    display: block;
+    color: white;
+    min-width: 30px;
+    padding: 5px;
+    margin: 0px 3px;
+    text-decoration: none;
+}
+.btlogout{
+    padding: 5px 10px;
+    background-color: #C9954A;
+    color: white;
+    margin-top: 7px;
+    border-radius: 5px;
+    text-decoration: none;
+    
+}
+
+#logout{
+    padding: 5px 10px;
+    color: white;
+    margin-top: 7px;
+    border-radius: 5px;
+    border: 2px solid #C9954A;
+    text-decoration: none;
+    margin-left: 20px;
+    
+}
+.btlogout:hover{
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    border: 2px solid #C9954A;
+}
+
+
+
+#user-info #user{
+    margin-left: -90px;
+    margin-top: 5px;
+}
+#user-info #user:hover{
+    text-decoration: none;
+    color: white;
+}
+
+/* ///////////////////////////////SECTION////////////////// */
+
+
+
+
+
+
+
+.section-form{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 70%;
+    background-color: burlywood;
+    padding: 35px;
+    border-radius: 10PX;
+    border: 2px solid rgba(151, 1, 1, 0.25);
+    box-shadow: 0 2PX 10PX black;
+}
+
+.section-form form input{
+    display: block;
+    width: 100%;
+    border: 2px;
+    background-color: white;
+    margin: 8px 0px;
+    height: 35px;
+    border: 1px solid rgba(151, 1, 1, 0.50);
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-family:Arial, Helvetica, sans-serif;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    font-size: 14px;
+}
+input:focus{
+
+    box-shadow: 0 0 0 4px rgba(151, 1, 1, 0.25);
+     border-radius: 5px;
+}
+.nawe{
+    display: flex;
+    gap: 10px;
+    
+}
+.input-group{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+
+
+.section-form form input[type="submit"]:hover{
+    opacity: 0.8;
+    
+}
+.section-form form input[type="submit"]{
+    margin: 15px 0px;
+}
+nav ul#user-info{
+   display: none;
+}
+.section-form form h3{
+    float: left;
+    margin: 7px 0px;
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #800000;
+}
+.re{
+    color: #ce9545;
+}
+.re:hover{
+    text-decoration: none;
+    color: #ce9545;
+}
+.remm{
+    color: #800000;
+}
+#sign-up{
+    padding: 3px 7px;
+    background-color: #5c0101;
+    border: none;
+    border-radius: 5px;
+    width: 85px;
+    margin-top: 13px;
+    color: white;
+    opacity: 0.8;
+}
+#sign-up:hover{
+   opacity: 1;
+}
+#sign-in{
+    padding: 3px 7px;
+    background-color: #5c0101;
+    border: none;
+    border-radius: 5px;
+    width: 85px;
+    margin-top: 13px;
+    color: white;
+    opacity: 0.8;
+}
+#sign-in:hover{
+   opacity: 1;
+}
+
+
+
+
+.boxx{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8;
+    margin:10px 0 ;
+}
+#rememberme{
+    width: 12px !important;
+    height: 12px !important;
+    margin-top: -2px;
+    margin-right: 3px;
+    padding: 0 !important;
+    display: inline-block !important;
+}
+
+
+
+/* ////////////////////////divvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv */
+
+.select1{
+    margin: 20px 10px 20px 151px;
+    display: inline;
+    padding: 5px 20px 5px 13px;
+    font-size: 15px;
+    border: 1px solid #C9954A;
+    border-radius: 3px;
+    outline: none;
+}
+.select1:focus{
+   box-shadow: 0 0 0 4px rgba(128, 0, 0, 0.25);
+     
+}
+.searchinput{
+    padding: 3px 410px 3px 7px;
+     margin-left: 25px;
+     border: 1px solid #C9954A;
+    border-radius: 3px;
+    outline: none;
+}
+.searchbtn{
+    padding: 3px 45px;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    background-color: #5c0101;
+    color: white;
+    font-size: 17px;
+    margin-left: 25px;
+}
+.searchbtn:focus{
+   box-shadow: 0 0 0 4px rgba(128, 0, 0, 0.25);
+     
+}
+.is{
+    font-size: 15px;
+    margin-right: 10px;
+}
+
+
+.container2{
+    width: 80%;
+    margin: auto;
+     padding: 20px 0px;
+}
+.pro{
+   width: 100%;
+    height: auto;
+    display: grid;
+    grid-template-columns:repeat(3,1fr) ;
+    grid-template-rows: repeat(4,1fr);
+    grid-gap: 15px 15px;
+    
+}
+.pro-im:hover{
+    box-shadow: 1px 1px 8px 2px black;
+}
+.pro .pro-im-inf p{
+    color: black;
+    padding: 2px 0px;
+}
+.pro-im{
+    width: 100%;
+    background-color: #c49a5f;
+    height: 690px;
+    text-align: center;
+    border: 2px solid rgba(151, 1, 1, 0.25);
+    border-radius: 5px;
+    overflow: hidden;
+}
+.pro-im img{
+    width: 100%;
+    height: 50%;
+    object-fit:cover;
+    border-radius: 5px;
+    transition: transform 0.7s ease;
+} 
+.pro-im img:hover{
+    transform: scale(1.1);
+}
+.pro-im-inf h2{
+    margin-top: 20px;
+    color: #5c0101;
+}
+.pro-img-bu .but{
+   padding: 8px;
+   margin: 0px 10px;
+   border-radius: 10px;
+   border: none ;
+   background-color: #79131d;
+   color: black;
+   opacity: 0.9;
+   color: whitesmoke;
+}
+.pro-img-bu .but:hover{
+    background-color: #800000;
+}
+.pro-img-bu .he{
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+/* ///////////////////////carrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrt */
+
+nav ul#user-info li i{
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+nav ul#user-info li{
+    margin: 0px 5px;
+}
+.shcart{
+    margin-left: -10px;
+    position: relative;
+}
+
+nav ul#user-info li .shop{
+    margin-left: 7px;
+    margin-top: 14px;
+    color: white;
+    position: absolute;
+}
+
+/* //////////////////div carrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrt */
+
+.cart-pro{
+    position: absolute;
+    width: 210px;
+    transform: translate(-40px,0);
+    background-color: #5c0101;
+    top: 50px;
+    padding: 10px 0px;
+    border: 1px solid #c49a5f;
+    border-radius: 7px;
+    display: none;
+}
+.cart-pro a{
+   display: block;
+   color: wheat;
+   margin: 4px 0;
+   padding: 0;
+
+    border: 1px solid #ce9545;
+   text-align: center;
+}
+.cart-pro a:hover{
+   text-decoration: none;
+   color: black;
+      background-color: #c49a5f;
+}
+
+.cart-title{
+    align-items: center;
+    margin-bottom: 10px;
+    background-color: wheat;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.qty-box button{
+    width: 28px;
+    height: 28px;
+    background-color: wheat;
+    border: 1px solid #ce9545;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 3px;
+}
+.qty-box button:hover{
+    background-color: #ce9545;
+}
+
+.qty-controls button{
+    width: 28px;
+    height: 28px;
+    background-color: wheat;
+    border: 1px solid #ce9545;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.qty-controls button:hover{
+    background-color: #ce9545;
+}
+.butt{
+    width: 28px;
+    height: 28px;
+    background-color: wheat;
+    border: 1px solid #ce9545;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+.butt:hover{
+    background-color: #ce9545;
+}
+.lov{
+    display: block;
+}
+
+/* التصميم بتاع ال carrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrt */
+
+
+
+
+
+
+
+.total-price {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  margin-top: 10px;
+  padding-top: 0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #800000;
+}
+
+/* تنسيق عنوان Favorite Items والخط الأحمر أسفله */
+.fav-title {
+  text-align: center;
+  font-size: 24px;
+  margin: 20px auto 30px;
+  width: fit-content;
+  padding:0px 17px 8px 17px;
+  border-bottom: 3px solid #5c0101;
+}
+
+/* تنسيق حاوية بطاقات المفضلة (3 في كل صف بالعرض) */
+.fav-pro {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 50px;
+}
+.pro .empty-msg{
+    margin-left: -950px;
+    text-align: left;
+}
+.fav-card:hover{
+     box-shadow: 1px 1px 8px 2px black;
+}
+
+/* شكل كل بطاقة في المفضلة */
+.fav-card {
+  background-color: #c49a5f;
+  border: 1px solid rgba(151, 1, 1, 0.25);
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+}
+
+.fav-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+
+
+.g{
+    color: #FAF0BE;
+    font-size: 20px;
+    margin-left: 10px;
+    padding: 10px 0px;
+}
+
+.empty-cart{
+    text-align: left;
+    color: black;
+    padding: 20px;
+    font-size: 16px;
+    display: none;
+}
+
+
+
+body .container3 .pro {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    height: auto;
+    min-height: unset;
+    margin-bottom: 10px;
+    padding-bottom: 0;
+}
+
+/* 2. تصميم الكارت الأفقي المطابق للصورة */
+body .container3 .pro-im {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    width: 480px;
+    height: auto;
+    background-color: #c49a5f;
+    border: 2px solid rgba(151, 1, 1, 0.25);
+    border-radius: 10px;
+    padding: 15px 20px;
+    text-align: left;
+}
+body .container3 .pro:hover{
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* 3. الصورة المربعة على اليسار */
+body .container3 .pro-im-img {
+    width: 105px;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+/* 4. قسم النصوص والأزرار على اليمين */
+body .container3 .pro-im-inf {
+    flex: 1;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+body .container3 .pro-im-inf h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 0 6px 0;
+    color: #800000;
+}
+
+body .container3 .pro-im-inf p {
+    font-size: 14px;
+    margin: 3px 0;
+    color: black;
+}
+
+/* 5. صف أزرار الكمية وزر الحذف في سطر واحد أفقي */
+body .container3 .cart-bottom-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+body .container3 .action {
+    display: inline-flex;
+    align-items: center;
+    margin: 0;
+}
+
+body .container3 .qty-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* أزرار + و - المربعة */
+body .container3 button {
+    width: 26px;
+    height: 26px;
+    background-color: #c49a5f;
+     border: 1px solid #800000;
+    border-radius: 4px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+body .container3 button:hover {
+    background-color: #800000;
+}
+
+/* 6. زر Remove from Cart الأحمر */
+body .container3 .pro-img-bu {
+    display: inline-block;
+    margin: 0;
+}
+
+body .container3 .but {
+    background-color: #8d1622;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+    width: auto;
+    height: auto;
+    cursor: pointer;
+}
+
+body .container3 .but:hover {
+    background-color: #800000;
+}
+
+
